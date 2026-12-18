@@ -2,20 +2,20 @@ from bookai.book import Book
 
 
 class LibraryMember:
-    def __init__(self, mbr_id: str, nm: str, eml: str) -> None:
-        self._mbr_id = mbr_id
-        self._nm = nm
-        self._eml = eml
+    def __init__(self, member_id: str, name: str, email: str) -> None:
+        self._member_id = member_id
+        self._name = name
+        self._email = email
         self._borrowed_books: list[Book] = []
 
-    def mbr_id(self) -> str:
-        return self._mbr_id
+    def member_id(self) -> str:
+        return self._member_id
 
-    def nm(self) -> str:
-        return self._nm
+    def name(self) -> str:
+        return self._name
 
-    def eml(self) -> str:
-        return self._eml
+    def email(self) -> str:
+        return self._email
 
     def borrowed_books(self) -> list[Book]:
         return self._borrowed_books
