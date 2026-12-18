@@ -4,21 +4,21 @@ Status = Literal["available", "borrowed", "lost"]
 
 
 class Book:
-    def __init__(self, ttl: str, auth: str, yr: int, isbn: str) -> None:
-        self._ttl = ttl
-        self._auth = auth
+    def __init__(self, title: str, author: str, year: int, isbn: str) -> None:
+        self._title = title
+        self._author = author
         self._isbn = isbn
-        self._yr = yr
+        self._year = year
         self._status: Status = "available"
 
-    def ttl(self) -> str:
-        return self._ttl
+    def title(self) -> str:
+        return self._title
 
-    def auth(self) -> str:
-        return self._auth
+    def author(self) -> str:
+        return self._author
 
-    def yr(self) -> int:
-        return self._yr
+    def year(self) -> int:
+        return self._year
 
     def isbn(self) -> str:
         return self._isbn
