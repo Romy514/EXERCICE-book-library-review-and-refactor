@@ -14,20 +14,17 @@
 
 ## 1. Identification de l'équipe
 
-- **Préfixe :** `<année>-<etablissement>-<groupe>` — ex. `2026-M1-ICE-DUPONT`
-  - `année` = année universitaire (ex. `2026`)
-  - `etablissement` = établissement et promotion (ex. `M1-ICE`)
-  - `groupe` = nom de famille du porteur, **sans accent, en majuscules**
-    (ex. `DUPONT`, `LEFEVRE`, `MARTIN-GARCIA`)
-- **Porteur de l'équipe :** (nom + pseudo GitHub)
+- **Préfixe :** `<année>-<etablissement>-<groupe>` — `2026-M1-ICE-CHAUVIERE`
+  - `année` = `2026`
+  - `etablissement` = `M1-ICE`
+  - `groupe` = `CHAUVIERE`
+- **Porteur de l'équipe :** (nom + pseudo GitHub) = `CHAUVIERE`, `Romy514`
 
 ## 2. Étudiants de l'équipe
 
 | Nom (état civil) | Pseudo GitHub | Rôle |
 |------------------|---------------|------|
-|                  |               | porteur |
-|                  |               | membre |
-|                  |               | membre |
+|  Romy Chauvière  |    Romy514    | porteur |
 
 ## 3. Rendu
 
