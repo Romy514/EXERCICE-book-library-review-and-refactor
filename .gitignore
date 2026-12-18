@@ -25,3 +25,4 @@ dist/
 
 # Corrigé enseignant : jamais publié aux étudiants
 prof/
+.coverage

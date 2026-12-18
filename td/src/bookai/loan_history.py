@@ -1,0 +1,2 @@
+class LoanHistory:
+    pass
